@@ -1,4 +1,8 @@
 # Home Assistant Integration
+## Automatic
+Check out the HA docs on how to set up discovery for MQTT here:
+https://www.home-assistant.io/docs/mqtt/discovery/
+
 Use the env variable section to set up the MQTT client and connect to your MQTT broker. If auto discovery is enabled in home assistant the following will be created:
 - An entity for each of your servers 
     - (sensor) Monitor server status
@@ -10,6 +14,7 @@ Use the env variable section to set up the MQTT client and connect to your MQTT 
 - An entity for each of your dockers
     - (switch) On/Off toggle Docker state
 
+## Manual
 Manual Config Example:
 The server and VM names are as they are in MQTT (spaces are underscores and all lower case)
 The payload options are started, stopped, paused, restart, kill, hibernate
