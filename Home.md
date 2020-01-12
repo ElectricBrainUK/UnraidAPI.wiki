@@ -3,7 +3,8 @@
 1. [Docker installation](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Docker-installation)
 2. [Home Assistant Integration](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Home-Assistant-Integration)
 3. [Lovelace config](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Lovelace-Config)
-4. [FAQ's](https://github.com/ElectricBrainUK/UnraidAPI/wiki/FAQ)
+4. [Web-UI](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Web-UI)
+5. [FAQ's](https://github.com/ElectricBrainUK/UnraidAPI/wiki/FAQ)
 
 ### Support
 For support please go to our discord channel: https://discord.gg/Qa3Bjr9
