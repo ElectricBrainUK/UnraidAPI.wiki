@@ -17,7 +17,7 @@ Use the env variable section to set up the MQTT client and connect to your MQTT 
 ## Manual
 Manual Config Example:
 The server and VM names are as they are in MQTT (spaces are underscores and all lower case)
-The payload options are started, stopped, paused, restart, kill, hibernate
+The **payload options** are **started, stopped, paused, restart, kill, hibernate**
 
 ```
 - platform: mqtt
@@ -29,4 +29,4 @@ The payload options are started, stopped, paused, restart, kill, hibernate
   payload_off: "stopped"
 ```
 
-When connecting the unraid api to an mqtt broker config details for all the various api functions is posted under the various homeassistant entity types. For example under homeassistant/switch/server/vm/config.
+When connecting the unraid api to an mqtt broker config details for all the various api functions are posted under the various homeassistant entity types. For example under **homeassistant/switch/server/vm/config**.
