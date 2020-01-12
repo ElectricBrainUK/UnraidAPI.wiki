@@ -1,5 +1,5 @@
 # Example Homeassistant lovelace config
-Please **install** all components below.
+Please **install** all components below (you can install them all with HACS).
 * https://github.com/hacs/integration
 * https://github.com/thomasloven/lovelace-auto-entities
 * https://github.com/thomasloven/lovelace-fold-entity-row
