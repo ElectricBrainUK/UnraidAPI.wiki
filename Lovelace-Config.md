@@ -1,17 +1,18 @@
 # Example Homeassistant lovelace config
-Please install all components below.
+Please **install** all components below.
 * https://github.com/hacs/integration
 * https://github.com/thomasloven/lovelace-auto-entities
 * https://github.com/thomasloven/lovelace-fold-entity-row
 * https://github.com/thomasloven/lovelace-card-modder
 * https://github.com/custom-cards/entity-attributes-card
 
-Optional if you also want the system stats/performance bars.
+**Optional** if you also want the system stats/performance bars.
 * https://www.home-assistant.io/integrations/glances
 * https://github.com/custom-cards/bar-card
 
 Edit the entities to your needs, for example:
-switch.unraid_vm_steam -> switch.unraid_vm_VMNAME
+
+`switch.unraid_vm_steam -> switch.unraid_vm_VMNAME`
 
 ![Steam](https://i.imgur.com/BFOOvo6.png) ![Server](https://i.imgur.com/2DqPr2A.png) 
 ```
