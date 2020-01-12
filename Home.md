@@ -1,1 +1,2 @@
-Welcome to the UnraidAPI wiki!
+1. [Lovelace config](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Lovelace-Config)
+2. 
