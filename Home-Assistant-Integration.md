@@ -14,6 +14,15 @@ Use the env variable section to set up the MQTT client and connect to your MQTT 
 - An entity for each of your dockers
     - (switch) On/Off toggle Docker state
 
+You will end up having entities like these:
+
+* binary_sensor.unraid_server **(Server info in attributes)**
+* binary_sensor.unraid_vm_VMNAME_usb_USBDEVICE
+* sensor.unraid_vm_VMNAME_status **(VM stats in attributes)**
+* switch.unraid_array 
+* switch.unraid_docker_DOCKERNAME **(Docker info in attributes)**
+* switch.unraid_vm_VMNAME **(VM info in attributes)**
+
 ## Manual
 Manual Config Example:
 The server and VM names are as they are in MQTT (spaces are underscores and all lower case)
