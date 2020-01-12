@@ -1,10 +1,16 @@
-## Install
+# Install
+## Community Applications unraid
+* [Youtube guide installing CA on unraid](https://www.youtube.com/watch?v=su2miwZNuaU)
+* [CA support unraid forums](https://forums.unraid.net/topic/38582-plug-in-community-applications/)
 
+Go to the `apps` tab and search for `unraid-api` and install it.
+
+## Manual
 Add the following template url to your list in the Docker tab on unraid: 
 https://github.com/ElectricBrainUK/docker-templates
 Then when you go to add container it should be listed.
 
-## Env variables
+### Env variables
 If you want to enable MQTT:
 
 ```
