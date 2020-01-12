@@ -4,6 +4,10 @@
 2. [Home Assistant Integration](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Home-Assistant-Integration)
 3. [Lovelace config](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Lovelace-Config)
 
+### Support
+For support please go to our discord channel: https://discord.gg/Qa3Bjr9
+
+For missing features please raise an issue (or a PR if you feel like giving it a go!)
 
 ***
 
