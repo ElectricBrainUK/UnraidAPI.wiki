@@ -11,7 +11,6 @@ Add the following template url to your list in the Docker tab on unraid:
 
 Then when you go to add container it should be listed.
 
-## MQTT:
 ### Env variables
 | Name | Type | Default | Description
 | ---- | ---- | ------- | -----------
