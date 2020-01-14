@@ -14,8 +14,8 @@ Then when you go to add container it should be listed.
 ### Env variables
 | Name | Type | Default | Description
 | ---- | ---- | ------- | -----------
-| MQTTBroker | string | **Required** | Your broker ip-address or domain e.g. `hassio`
-| MQTTPort | number | **Required** | 1883 (Plain) / 8883 (SSL on hassio)
+| MQTTBroker | string | **Required if enabled** | Your broker ip-address or domain e.g. `hassio`
+| MQTTPort | number | **Required if enabled** | 1883 (Plain) / 8883 (SSL on hassio)
 | MQTTUser | string | none | MQTT username
 | MQTTPass | string | none | MQTT password
 | MQTTBaseTopic | string | homeassistant | The base topic for all MQTT publishes
