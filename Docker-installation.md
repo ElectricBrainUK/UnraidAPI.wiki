@@ -24,4 +24,4 @@ Then when you go to add container it should be listed.
 | MQTTRefreshRate | number | 20 | Time in seconds to poll for updates
 | MQTTCacheTime | number | 60 | Time in minutes after which all entities will be updated in MQTT
 | KeyStorage | string | config | Where to store the secure keys. If left blank the keys are kept in memory and will be destroyed each time the container is updated. Set to config to have the data persist
-| Docker Port mapping | number | 3005 | Default web-UI port. Container 80:3005 host
+| Docker host port | number | 3005 | Default web-UI port. Container 80:3005 host
