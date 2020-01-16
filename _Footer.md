@@ -1,1 +1,1 @@
-Icon made by [Freepik](https://www.flaticon.com/authors/freepik)
+Icon made by [Freepik](https://www.flaticon.com/authors/freepik?style=centerme)
