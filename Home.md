@@ -20,6 +20,3 @@ For support please go to our discord channel: https://discord.gg/Qa3Bjr9
 
 We develop all of our apps in our spare time so if you feel like supporting us please donate:
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9EC6MMLG7KLNA&source=url)
-
-***
-Icon made by [Freepik](https://www.flaticon.com/authors/freepik)
