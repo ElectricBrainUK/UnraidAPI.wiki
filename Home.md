@@ -1,5 +1,7 @@
 # UnraidAPI 
-![](https://github.com/ElectricBrainUK/UnraidAPI/blob/icon/icon.png)
+<p align="center"> 
+<img src="https://github.com/ElectricBrainUK/UnraidAPI/blob/master/static/icon.png">
+</p>
 
 1. [Docker installation](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Docker-installation)
 2. [Home Assistant Integration](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Home-Assistant-Integration)
