@@ -1,6 +1,6 @@
 # UnraidAPI 
 <p align="center"> 
-<img src="https://github.com/ElectricBrainUK/UnraidAPI/blob/master/static/icon.png">
+<img src="https://github.com/ElectricBrainUK/UnraidAPI/blob/master/static/iconx64.png">
 </p>
 
 1. [Docker installation](https://github.com/ElectricBrainUK/UnraidAPI/wiki/Docker-installation)
